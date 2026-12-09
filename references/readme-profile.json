@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 366｜Vertical Stipple Array: keeps the photograph and distils its core subject and spatial structure into a mid-century modernist illustration on warm white, repeating broad shapes in a vertical array with one tiny silhouette for scale contrast. Hard-edge flat colour and built-up stippling dissolve into the unframed lower edge; hues shift with the photo in a bright, clean cool dominant palette cut by warm vertical lines. Below the full-bleed artwork, symmetrical Swiss editorial lettering pairs two large vertically striped title characters around a small stacked English word, a factual exhibition-label line, and corner micro text (simplified characters when Chinese is used). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-366 or asks for a vertical stippled array, mid-century modernist flat illustration or Swiss editorial poster from a photo.",
+  "short_description": "竖列点彩：把照片主体化为竖向重复的冷色点彩大形，配暖色竖线、微小剪影与条纹大字",
+  "zh-CN": {
+    "name": "竖列点彩",
+    "tagline": "把照片主体化为竖向重复的冷色点彩大形，配暖色竖线、微小剪影与对称条纹大字。",
+    "look": "上半保留照片原本的真实摄影样貌，下半在暖白底色上做成中世纪现代主义装饰插画。画面从照片里提炼核心主体与空间结构，概括成大形沿竖向重复排成有节奏的阵列，并在其中点缀一处微小剪影，拉开大小尺度对比。图形结合硬边平涂、点彩积色与图底消融，下缘不画边框而自然化入暖白底色；色相随照片变化，始终保持明亮通透的基调，由大面积冷色作主调，再穿插暖色竖线形成清冽安静的冷暖对比。插画满版出血，下方按中轴对称排布书籍封面式的文字：取照片里看得见的物件或地点作题，左右分列填充竖向细条纹的大字，中间竖叠一个英文小词作陪衬，底下是一行只描述可见景象、不写感悟的展签注释，四角配微字，使用中文时一律用简体。",
+    "traits": [
+      "竖向重复的大形阵列",
+      "硬边平涂与点彩积色",
+      "冷色主调与暖色竖线",
+      "微小剪影与无框消融下缘",
+      "中轴对称的竖纹大字与展签注"
+    ],
+    "good": [
+      "轮廓清楚、适合纵向重复排列的主体：一只猫、一只海鸥、一把伞、一束花",
+      "自带竖向线条或纵深结构的场景：白桦林、松林、窗帘、拱廊、床铺",
+      "光线洁净通透、主次分明的照片，便于抽出清亮的冷色主调与暖色点缀"
+    ],
+    "poor": [
+      "人物密集、物件杂乱堆满画面的照片，很难概括成利落的竖向重复大形",
+      "想要暗调厚重、浓郁夜景或写实光影质感的需求，画面会固定走向明亮高调的清冽底色",
+      "想要画上完整边框、非对称版式，或在注释里写抒情感悟的需求"
+    ]
+  },
+  "en": {
+    "name": "Vertical Stipple Array",
+    "tagline": "Turns your photo into a cool stippled vertical array with warm vertical lines and striped title type.",
+    "look": "The upper half keeps the photograph's true photographic look, while the lower half turns into a mid-century modernist decorative illustration on a warm white ground. It distils the core subject and spatial structure into broad shapes repeated in a vertical array that builds rhythm, accented by a tiny silhouette that creates a play of scale. Drawn with hard-edge flat colour, built-up stippling and figure-ground dissolve, the illustration has no lower border and melts softly into the ground; its hues shift with the photo while staying bright, clean and translucent, pairing a wide cool dominant hue with warm vertical lines for a crisp, still mood. The artwork bleeds full into symmetrical lettering along the central axis in a quiet Swiss editorial manner: a concrete object or place from the photo forms a split pair of large title characters filled with fine vertical stripes flanking a small stacked English companion word, with a single factual exhibition-label line below describing only what is seen, micro text in each corner, and simplified characters whenever Chinese is used.",
+    "traits": [
+      "Vertical array of broad shapes",
+      "Hard-edge flat colour and stippling",
+      "Cool dominant hue with warm vertical lines",
+      "Tiny silhouette and unframed melting edge",
+      "Symmetrical striped title and exhibition label"
+    ],
+    "good": [
+      "Clear subjects that repeat cleanly along a vertical rhythm: a cat, a seagull, an umbrella, a bunch of tulips",
+      "Scenes with natural vertical lines or spatial depth: a birch forest, pine trees, sheer curtains, stone arches, a made bed",
+      "Clean, airy photos with distinct hues that translate smoothly into a bright cool field with warm accents"
+    ],
+    "poor": [
+      "Crowded or cluttered scenes packed with tiny details that resist simplification into broad repeating shapes",
+      "Requests for dark, moody low-key lighting or photographic realism, since the style locks onto a bright, high-key palette on warm white",
+      "Requests for a framed bottom border, an asymmetric layout, or poetic musings instead of a factual caption"
+    ]
+  },
+  "ja": {
+    "name": "縦列の点彩",
+    "tagline": "写真の主体を縦に並ぶ涼やかな点彩の大形にまとめ、暖かい縦線と縞模様の大文字を添えます。",
+    "look": "上半分は元の写真のままの風合いを残し、下半分は温かみのある白地にミッドセンチュリー・モダニズム風の装飾イラストとして仕立てます。写真の中心となる主体と空間の構造を取り出して大きな形に要約し、縦方向の反復配列でリズムをつくりながら、ごく小さなシルエットを添えてスケールの対比を生み出します。硬質な平塗りと点彩の色の重なり、図と地の溶け合いを用い、イラストの下端には枠線を置かずそのまま地色へ溶け込ませます。色相は写真に合わせて変化しつつも明るく澄んだ高彩度の調子を保ち、広い冷色の主調に暖かい縦線を差し込んで清冽で静かな冷暖対比をつくります。絵柄は断ち切りで全面に広がり、その下にスイス・エディトリアル風の静かな中央対称の文字組みが続きます。写真に写る具体的な物や場所を題に選び、縦の細い縞を詰めた大文字を左右に分けて中央に小さな縦積みの英単語を添え、その下に見たままの情景だけを記す展示ラベル風の一行と四隅の微細な文字を置き、中国語を使う場合はすべて簡体字にします。",
+    "traits": [
+      "縦に反復する大きな形の配列",
+      "硬質な平塗りと点彩の色の重なり",
+      "涼やかな冷色主調と暖かい縦線",
+      "小さなシルエットと下縁の溶け込み",
+      "中央対称の縦縞大文字と展示ラベル"
+    ],
+    "good": [
+      "輪郭がはっきりして縦の反復にまとまりやすい主体：猫、カモメ、傘、花束",
+      "縦方向の線や奥行きを備えた場面：白樺林、松林、レースカーテン、アーチ回廊、ベッド",
+      "光が澄んで主役と背景が分かれた写真（明るい冷色の主調と暖色の縦線を引き出しやすいため）"
+    ],
+    "poor": [
+      "人や細かな物が画面いっぱいに密集し、大きな形の縦配列へ整理しにくい写真",
+      "暗く重厚な夜景や写実的な陰影を求める場合（明るく澄んだ高調の配色に固定されるため）",
+      "下端に枠線を入れたい、非対称のレイアウトにしたい、注釈に感想や詩的な言葉を入れたい場合"
+    ]
+  },
+  "ko": {
+    "name": "세로 배열 점묘",
+    "tagline": "사진의 주체를 세로로 반복되는 청량한 점묘 큰 형태로 정리하고 따뜻한 세로선과 줄무늬 큰 제목을 더합니다.",
+    "look": "위쪽은 사진 본래의 실제 촬영 느낌을 그대로 남기고, 아래쪽은 따뜻한 흰 바탕 위에 미드센추리 모더니즘 장식 일러스트로 풀어냅니다. 사진의 핵심 주체와 공간 구조를 추려 큰 형태로 단순화한 뒤 세로로 반복 배열해 리듬을 만들고, 아주 작은 실루엣을 하나 더해 크기 대비를 줍니다. 경계가 또렷한 평칠과 점묘 색감, 도형과 바탕이 스며드는 표현을 쓰며, 일러스트 아랫부분은 테두리 없이 바탕색으로 자연스럽게 녹아듭니다. 색상은 사진에 따라 달라지되 밝고 선명하며 맑은 톤을 유지하고, 넓은 차가운 주조색에 따뜻한 세로선을 대비시켜 청량하고 고요한 분위기를 전합니다. 일러스트는 화면 끝까지 꽉 차게 이어지고 아래에는 책 표지 제목 같은 스위스 편집 스타일의 중앙 대칭 타이포그래피가 놓입니다. 사진 속 구체적인 사물이나 장소를 제목으로 삼아 가는 세로 줄무늬를 채운 큰 글자를 좌우로 나누고 가운데에 작은 영어 단어를 세로로 쌓으며, 아래에는 감상 없이 눈에 보이는 장면만 적는 전시 라벨 한 줄과 네 모서리의 작은 글자를 배치하고, 중국어를 쓸 때는 모두 간체자로 적습니다.",
+    "traits": [
+      "세로로 반복되는 큰 형태 배열",
+      "단단한 평칠과 점묘 색감",
+      "차가운 주조색과 따뜻한 세로선",
+      "작은 실루엣과 테두리 없이 녹는 하단",
+      "중앙 대칭 세로줄 제목과 전시 라벨"
+    ],
+    "good": [
+      "윤곽이 뚜렷해 세로 리듬으로 반복하기 좋은 주체: 고양이, 갈매기, 우산, 꽃다발",
+      "자연스러운 세로 구조나 공간 깊이가 있는 장면: 자작나무 숲, 소나무 숲, 커튼, 아치 회랑, 침대",
+      "빛이 맑고 주체와 배경이 깔끔하게 나뉘어 밝은 차가운 주조색과 따뜻한 선 대비가 잘 살아나는 사진"
+    ],
+    "poor": [
+      "인파가 몰리거나 작은 물건이 빼곡히 들어차 큰 형태의 세로 배열로 단순화하기 어려운 사진",
+      "어둡고 묵직한 야경이나 사실적인 명암을 원하는 경우(밝고 선명한 고명도 배색으로 고정됩니다)",
+      "하단에 딱딱한 테두리를 두르거나, 비대칭 배치나 감상적인 문구의 설명을 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "صفوف التنقيط الرأسية",
+    "tagline": "يحوّل صورتك إلى صفوف رأسية من أشكال منقّطة باردة ومشرقة مع خطوط رأسية دافئة وعنوان مخطّط متماثل.",
+    "look": "يحتفظ النصف العلوي بمظهر الصورة الفوتوغرافية الحقيقي، بينما يتحوّل النصف السفلي إلى رسم توضيحي زخرفي بأسلوب حداثة منتصف القرن على أرضية بيضاء دافئة. يستخلص العمل العنصر الأساسي وبنية المكان من الصورة ويختزلهما في أشكال عريضة تتكرّر في صفوف رأسية تصنع إيقاعاً منتظماً، مع ظل دقيق مفرد يخلق مفارقة واضحة في المقياس. يجمع الرسم بين التلوين المسطح حاد الحواف والتنقيط المتراكم وذوبان الشكل في الأرضية، فتندمج حافته السفلية بسلاسة في الأبيض الدافئ من دون إطار؛ وتُستمد الدرجات اللونية من الصورة نفسها وتتغيّر معها ضمن نغمة مضيئة صافية وشفافة، يغلب عليها لون بارد واسع تقابله خطوط رأسية دافئة تمنح المشهد صفاءً وهدوءاً. يمتد الرسم حتى حواف الصفحة ويليه تنسيق نصي متماثل حول المحور الأوسط بروح التحرير السويسري وعناوين أغلفة الكتب: عنوان يستقي اسمه من شيء ملموس أو مكان في الصورة، في هيئة حرفين كبيرين متقابلين يميناً ويساراً مملوءين بخطوط رأسية دقيقة يتوسطهما لفظ إنجليزي صغير مكدّس عمودياً، وأسفل ذلك سطر واحد بأسلوب بطاقة معرض يصف ما يُرى فعلياً بلا تأملات، ونصوص دقيقة في الزوايا، وتُكتب الصينية بالأحرف المبسطة عند استخدامها.",
+    "traits": [
+      "صفوف رأسية من أشكال عريضة متكررة",
+      "تلوين مسطح حاد الحواف وتنقيط متراكم",
+      "لون بارد سائد مع خطوط رأسية دافئة",
+      "ظل دقيق وحافة سفلية ذائبة بلا إطار",
+      "عنوان متماثل بخطوط رأسية وتعليق معرض"
+    ],
+    "good": [
+      "عناصر واضحة المعالم تتكرّر بسلاسة في إيقاع رأسي: قطة، نورس، مظلة، باقة زهور",
+      "مشاهد ذات خطوط رأسية طبيعية أو عمق مكاني: غابة بتولا، أشجار صنوبر، ستائر شفافة، أروقة مقوسة، سرير مرتّب",
+      "صور صافية الإضاءة واضحة الفصل بين العنصر والخلفية، تبرز فيها الدرجات الباردة المضيئة مع الخطوط الدافئة"
+    ],
+    "poor": [
+      "مشاهد مزدحمة أو مكدّسة بالتفاصيل الصغيرة التي يصعب اختزالها في أشكال عريضة متكررة",
+      "طلبات الإضاءة الداكنة الثقيلة أو الأجواء الليلية أو الواقعية الفوتوغرافية، لأن الأسلوب يلتزم بنغمة مضيئة وصافية على أرضية بيضاء دافئة",
+      "طلبات وضع إطار سفلي حاد، أو تخطيط غير متماثل، أو كتابة خواطر وجدانية بدل الوصف المباشر لما يظهر في المشهد"
+    ]
+  }
+}
