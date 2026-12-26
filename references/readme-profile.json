@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 366｜Vertical Stipple Array: keeps the photograph and distils its core subject and spatial structure into a mid-century modernist illustration on warm white, repeating broad shapes in a vertical array with one tiny silhouette for scale contrast. Hard-edge flat colour and built-up stippling dissolve into the unframed lower edge; hues shift with the photo in a bright, clean cool dominant palette cut by warm vertical lines. Below the full-bleed artwork, symmetrical Swiss editorial lettering pairs two large vertically striped title characters around a small stacked English word, a factual exhibition-label line, and corner micro text (simplified characters when Chinese is used). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-366 or asks for a vertical stippled array, mid-century modernist flat illustration or Swiss editorial poster from a photo.",
-  "short_description": "竖列点彩：把照片主体化为竖向重复的冷色点彩大形，配暖色竖线、微小剪影与条纹大字",
+  "short_description": "竖条纹大字·点彩积色·博物书封：把照片主体化为竖向重复的冷色点彩大形，配暖色竖线、微小剪影与条纹大字",
   "zh-CN": {
-    "name": "竖列点彩",
+    "name": "竖条纹大字·点彩积色·博物书封",
+    "old_name": "竖列点彩",
+    "open": "原片里的暗影和深水，在下半张都洗成了亮蓝。底边散成细点化进纸面，再压上竖条纹大字。",
+    "points": [
+      {
+        "title": "叠成一排还是那只狐狸",
+        "text": "冰面上的赤狐正朝左转头，画里把它横向排成一列分身。两旁分身越往外越淡，把中间尖耳朵黑腿的正主托了出来，站着的狐狸像连拍一样有了动势。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "借天鹅嘴的橘色给浪分格",
+        "text": "白天鹅那张，把嘴上那点橘色拉成几道竖线，穿进蓝浪里。横着的浪被橘线隔出了间距，孤零零的橘嘴也跟竖线、橘色的英文连上了。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "新手常把插画框成方格子，底下另排文字。其实底边不用框线，靠点彩散进纸底就是图底消融。图和字共用底纸，版面自然就顺了。",
+    "trick_prompt": "暖白纸底装饰插画，冷色点彩平涂，借主体暖色拉竖线对比；下缘不设框线、散点化入纸底，下方排竖条纹大字。",
+    "when": "偏暗的风景或动物照：雪地树林、远山、深色湖面上的水鸟。",
     "tagline": "把照片主体化为竖向重复的冷色点彩大形，配暖色竖线、微小剪影与对称条纹大字。",
     "look": "上半保留照片原本的真实摄影样貌，下半在暖白底色上做成中世纪现代主义装饰插画。画面从照片里提炼核心主体与空间结构，概括成大形沿竖向重复排成有节奏的阵列，并在其中点缀一处微小剪影，拉开大小尺度对比。图形结合硬边平涂、点彩积色与图底消融，下缘不画边框而自然化入暖白底色；色相随照片变化，始终保持明亮通透的基调，由大面积冷色作主调，再穿插暖色竖线形成清冽安静的冷暖对比。插画满版出血，下方按中轴对称排布书籍封面式的文字：取照片里看得见的物件或地点作题，左右分列填充竖向细条纹的大字，中间竖叠一个英文小词作陪衬，底下是一行只描述可见景象、不写感悟的展签注释，四角配微字，使用中文时一律用简体。",
     "traits": [
